@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jay Agrawal — Portfolio</title>
+  <meta name="description" content="Jay Agrawal's personal portfolio — Designer, Developer, and Creator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Portfolio</a>
+      <nav class="nav-links">
+        <a href="#services" class="nav-link active-pill">Services</a>
+        <a href="#works" class="nav-link">Works</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <span class="nav-phone">+91 (000) 000 0000</span>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#works">Works</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1 class="hero-heading">Hey There,<br />I'm <span class="name-highlight">Your Name</span></h1>
+        <p class="hero-sub">I design beautifully simple<br />things. And I love what I do.</p>
+        <a href="mailto:yourname@gmail.com" class="hero-email">yourname@gmail.com</a>
+        <div class="hero-stat">
+          <span class="stat-num">10</span>
+          <div class="stat-label">YEARS<br />EXPERIENCE</div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="brush-bg"></div>
+        <img src="assets/hero.jpg" alt="Profile" class="hero-img" id="heroImg" />
+        <div class="hero-badge">
+          <div class="badge-icon">✦</div>
+          <div class="badge-text">
+            <strong>IDF CERTIFIED</strong><br />
+            PROFESSIONAL<br />
+            UI/UX DESIGNER
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES + STATS ========== -->
+  <section class="services-section" id="services">
+    <div class="services-container">
+
+      <!-- Left: Service Cards -->
+      <div class="services-cards">
+        <div class="service-card" data-delay="0">
+          <div class="service-icon" style="background:#2BAA8C;">🌐</div>
+          <div class="service-info">
+            <h3>Website Design</h3>
+            <p>76 Projects</p>
+          </div>
+        </div>
+        <div class="service-card" data-delay="100">
+          <div class="service-icon" style="background:#F5A623;">📱</div>
+          <div class="service-info">
+            <h3>Mobile App Design</h3>
+            <p>63 Projects</p>
+          </div>
+        </div>
+        <div class="service-card" data-delay="200">
+          <div class="service-icon" style="background:#E05A5A;">✏️</div>
+          <div class="service-info">
+            <h3>Brand Identity</h3>
+            <p>47 Projects</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: What I Help -->
+      <div class="services-content">
+        <h2 class="section-heading">What do I help?</h2>
+        <p class="services-desc">I will help you with finding a solution and solve your problems. We use process design
+          to create digital products. Besides that also help their business.</p>
+        <p class="services-desc">We use process design to create digital products. Besides that also help their
+          business.</p>
+        <div class="stats-row">
+          <div class="stat-item">
+            <span class="stat-big" data-target="285">0</span>
+            <span class="stat-plus">+</span>
+            <p>Project Completed</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-big" data-target="190">0</span>
+            <span class="stat-plus">+</span>
+            <p>Happy Clients</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== WORK EXPERIENCE ========== -->
+  <section class="experience-section" id="experience">
+    <div class="experience-container">
+      <h2 class="section-heading center">My Work Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item fade-in" data-delay="0">
+          <div class="timeline-date">
+            <p class="company">Self-Employed</p>
+            <p class="period">Jan 2022 – Present</p>
+          </div>
+          <div class="timeline-dot teal"></div>
+          <div class="timeline-content">
+            <h3>Visual Designer</h3>
+            <p>A visual designer designs for a variety of platforms, which may include reserved and internet sites,
+              games, kiosks, and wearables. In short, they create the concepts.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in" data-delay="150">
+          <div class="timeline-date">
+            <p class="company">New Man Services</p>
+            <p class="period">Jun 2019 – Dec 2021</p>
+          </div>
+          <div class="timeline-dot orange"></div>
+          <div class="timeline-content">
+            <h3>UI/UX Designer</h3>
+            <p>User interface design or user interface engineering is the design of user interfaces for machines and
+              software, such as computers, home appliances, mobile devices.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in" data-delay="300">
+          <div class="timeline-date">
+            <p class="company">Global Solution</p>
+            <p class="period">Feb 2017 – May 2019</p>
+          </div>
+          <div class="timeline-dot yellow"></div>
+          <div class="timeline-content">
+            <h3>Sr. Product Designer</h3>
+            <p>Find Product Photography Canada. Large Selection. Always Safe. Cheap Prices. Full Offer. Save Online.
+              Compare Online.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LATEST WORKS ========== -->
+  <section class="works-section" id="works">
+    <div class="works-container">
+      <div class="works-header">
+        <div>
+          <h2 class="section-heading">My Latest Works</h2>
+          <p class="works-sub">Perfect solution for digital experience</p>
+        </div>
+        <a href="#" class="explore-link">Explore More Works →</a>
+      </div>
+
+      <div class="works-grid">
+        <div class="work-card work-card--teal fade-in" data-delay="0">
+          <div class="work-card-tag">App Design</div>
+          <p class="work-card-sub">Agency Website</p>
+          <div class="work-card-img-wrap">
+            <div class="work-placeholder-img">📱</div>
+          </div>
+        </div>
+        <div class="work-card work-card--dark fade-in" data-delay="150">
+          <div class="work-card-tag">Web Design</div>
+          <p class="work-card-sub">Agency Website</p>
+          <div class="work-card-img-wrap">
+            <div class="work-placeholder-img">💻</div>
+          </div>
+        </div>
+        <div class="work-card work-card--yellow fade-in" data-delay="300">
+          <div class="work-card-tag">Branding</div>
+          <p class="work-card-sub">Identity Package</p>
+          <div class="work-card-img-wrap">
+            <div class="work-placeholder-img">🎨</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="testimonials-container">
+      <h2 class="section-heading center">People talk about us</h2>
+      <p class="testimonials-sub center">I got a job that was in accordance with his salary and field of work, the
+        process of submitting an application was quite easy.</p>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in" data-delay="0">
+          <p class="testimonial-text">"A comprehensive of this font has found these results satisfactorily meant is the
+            most popular products of the site. You wouldn't really say I still remember"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#2BAA8C;">J</div>
+            <span>John Brendow</span>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in featured" data-delay="150">
+          <p class="testimonial-text">"A comprehensive of this font has found these results satisfactorily meant is the
+            most popular products of the site. You wouldn't really say I still remember"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#F5A623;">S</div>
+            <span>Saudhor Halozo</span>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in" data-delay="300">
+          <p class="testimonial-text">"A comprehensive of this font has found these results satisfactorily meant is the
+            most popular products of the site. You wouldn't really say I still remember"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:#E05A5A;">M</div>
+            <span>Maria Sanduka</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / FOOTER ========== -->
+  <footer class="footer" id="contact">
+    <div class="footer-container">
+      <div class="footer-cta">
+        <h2>Let's make something<br /><span class="footer-amazing">amazing together.</span></h2>
+        <p>Start by <a href="mailto:yourname@gmail.com" class="say-hi">saying hi 👋</a></p>
+      </div>
+      <div class="footer-info">
+        <p class="footer-address">141 New York, FL 5463, USA</p>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#works">Works</a>
+          <a href="#experience">Experience</a>
+          <a href="#testimonials">Notes</a>
+        </div>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-btn" aria-label="GitHub">gh</a>
+          <a href="#" class="social-btn" aria-label="Dribbble">dr</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Portfolio © 2025. All Rights Reserved</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
